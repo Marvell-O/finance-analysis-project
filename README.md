@@ -61,13 +61,5 @@ The Power BI dashboard includes:
 
 ---
 
-## 🎥 Project Walkthrough
-A screen recording is included explaining:
-- SQL queries and database design  
-- Data analysis process  
-- Power BI dashboard  
-
----
-
 ## 👤 Author
 Marvellous Amaechi
